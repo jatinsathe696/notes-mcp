@@ -1,0 +1,8 @@
+[
+  {
+    "id": 1,
+    "title": "MCP ",
+    "content": "MCP stands for Model Context Protocol, an open standard introduced by Anthropic in late 2024 that lets AI models connect to external tools, data sources, and services in a consistent way.  The problem it solves: Before MCP, every AI app had to build custom integrations for each tool it wanted to use (Slack, GitHub, a database, Google Drive, and so on). That meant lots of duplicated work. MCP gives everyone a shared \"language\" so a tool built once can work with any compatible AI app.",
+    "created": "2026-12-17T14:55:37"
+  }
+]
